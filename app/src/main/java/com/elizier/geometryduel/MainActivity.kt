@@ -51,8 +51,10 @@ class MainActivity : AppCompatActivity() {
             setSupportZoom(false)
             builtInZoomControls = false
             displayZoomControls = false
-            setLayerType(View.LAYER_TYPE_HARDWARE, null)
         }
+
+        // Hardware acceleration - correct place (on the View)
+        webView.setLayerType(View.LAYER_TYPE_HARDWARE, null)
 
         webView.webViewClient = object : WebViewClient() {
             override fun shouldOverrideUrlLoading(view: WebView?, url: String?): Boolean {
