@@ -1,15 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.GeometryDuel" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <item name="colorPrimary">#00FFFF</item>
-        <item name="colorPrimaryVariant">#0D0D14</item>
-        <item name="colorOnPrimary">#0D0D14</item>
+    <style name="Theme.GeometryDuel" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
         <item name="android:statusBarColor">#0D0D14</item>
         <item name="android:navigationBarColor">#0D0D14</item>
-    </style>
-
-    <style name="Theme.GeometryDuel.Fullscreen" parent="Theme.GeometryDuel">
-        <item name="android:windowFullscreen">true</item>
-        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowBackground">#0D0D14</item>
     </style>
 </resources>
