@@ -1,40 +1,27 @@
-# Geometry Duel – Android (Kotlin)
+# Geometry Duel – Kotlin Nativo
 
-APK nativo em **Kotlin** que carrega o jogo completo (HTML5) num WebView fullscreen.
+Jogo **nativo Android em Kotlin** (Canvas + game loop).
 
-## O que inclui
+## Features atuais
 
-- Lobby com **5 mapas**
-- Power-ups (Bola Dupla, Lentidão, Escudo, Pontos x2)
-- Morte súbita
-- Dual player local (um de cada lado)
-- Orientação landscape forçada
-- Immersive mode (sem barras do sistema)
-- Compatível **Android 6.0+** (API 23) – 32 e 64 bit
+- Lobby (escolher 1–4 jogadores + mapa)
+- 1 jogador = vs Bot
+- 2–4 jogadores local (touch)
+- Mapas: Clássico e Pilares
+- Poderes: PULL e REPEL
+- Rounds + score
 
 ## Package
 
 `com.elizier.geometryduel`
 
-## Como gerar o APK
+## Build APK
 
-### No GitHub (recomendado)
-1. Vai a **Actions**
-2. Corre o workflow **Build APK**
-3. Descarrega o artifact `GeometryDuel-debug`
+Actions → **Build APK** → descarregar artifact.
 
-### Localmente
-```bash
-./gradlew assembleDebug
-# APK em: app/build/outputs/apk/debug/
-```
+## Próximos passos
 
-## Controlos no jogo
-
-- **P1 (esquerda)**: Joystick + PULL + REPEL
-- **P2 (direita)**: Joystick + PULL + REPEL
-
----
-
-Autor: Elizier Dias  
-Repo: https://github.com/Kratos778/Geometry-Duel
+- Mais mapas e poderes estratégicos
+- Melhor IA dos bots
+- 3 e 4 jogadores com controlos melhor distribuídos
+- Música de fundo
