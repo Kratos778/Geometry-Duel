@@ -1,1 +1,38 @@
-<!DOCTYPE html><html><head><title>Geometry Duel</title><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><style>body{margin:0;background:#0d0d14;color:#e8f7ff;font-family:system-ui}h1{text-align:center;margin-top:40vh}</style></head><body><h1>Geometry Duel</h1><p style="text-align:center">Carrega o ficheiro completo localmente ou atualiza este asset com o index.html completo.</p><script>location.href='https://raw.githubusercontent.com/Kratos778/Geometry-Duel/main/index.html'</script></body></html>
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<title>Geometry Duel</title>
+<meta name="theme-color" content="#0d0d14">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap">
+<style>
+  :root{
+    --bg:#0d0d14; --fg:#e8f7ff; --p1:#00ffff; --p2:#ff3366; --orb:#ffe633;
+    --font:'Orbitron','Segoe UI',system-ui,sans-serif;
+    color-scheme:dark;
+  }
+  html,body{margin:0;padding:0;height:100%;overflow:hidden;background:var(--bg);color:var(--fg);
+    overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none;
+    -webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;font-family:var(--font)}
+  canvas{display:block;position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+  #rotate{position:fixed;inset:0;display:none;z-index:5;background:var(--bg);
+    flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;padding:24px;box-sizing:border-box}
+  #rotate.on{display:flex}
+  #rotate .ph{width:64px;height:110px;border:3px solid var(--p1);border-radius:10px;box-shadow:0 0 18px var(--p1);
+    animation:rot 2.2s ease-in-out infinite}
+  #rotate p{margin:0;font-weight:700;letter-spacing:.12em;font-size:14px;color:var(--p1);text-shadow:0 0 10px var(--p1)}
+  @keyframes rot{0%,20%{transform:rotate(0)}60%,100%{transform:rotate(-90deg)}}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="rotate"><div class="ph"></div><p>GIRE O APARELHO<br>PARA O MODO PAISAGEM</p></div>
+<script>
+// FULL GAME WILL BE LOADED - PLACEHOLDER FOR SIZE
+// Please replace this file with the complete index (4).html content
+alert('Carrega o index.html completo no assets. O jogo completo tem ~48KB.');
+</script>
+</body>
+</html>
